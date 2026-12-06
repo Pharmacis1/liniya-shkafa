@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Линия шкафа - архитектурные шкафы-купе на заказ</title>
+  <meta name="description" content="Проектируем и изготавливаем шкафы-купе на заказ с точностью до 1 мм. Пошаговый архитектурный конструктор с чертежом Фасад и Внутри.">
+
+  <meta property="og:title" content="Линия шкафа - шкафы-купе, встроенные в архитектуру комнаты">
+  <meta property="og:description" content="Реализованные проекты, 4-шаговый конструктор размеров и материалов и понятная разбивка стоимости.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/hero-wardrobe.jpg">
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <rect x="0.75" y="0.75" width="18.5" height="18.5" stroke="#111111" stroke-width="1.5"></rect>
+          <line x1="7" y1="1" x2="7" y2="19" stroke="#111111" stroke-width="1.5"></line>
+          <line x1="13" y1="1" x2="13" y2="19" stroke="#111111" stroke-width="1.5"></line>
+        </svg>
+        <span>Линия шкафа</span>
+      </a>
+
+      <nav class="nav-links" id="site-nav" aria-label="Основная навигация">
+        <a href="#projects">Проекты</a>
+        <a href="#configurator">Конструктор</a>
+        <a href="#materials">Материалы</a>
+        <a href="#showroom">Шоурум</a>
+      </nav>
+
+      <div class="header-right">
+        <a href="tel:+74951284010" class="header-phone tabular-nums">+7 495 128-40-10</a>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Открыть меню">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="hero-stage">
+        <img src="assets/hero-wardrobe.jpg" alt="Встроенный шкаф-купе от пола до потолка в светлой минималистичной квартире" class="hero-img">
+
+        <div class="container hero-overlay-wrap">
+          <div class="hero-card">
+            <h1>Шкафы-купе, встроенные в архитектуру комнаты</h1>
+            <p class="hero-sub">
+              Проектируем и изготавливаем на заказ с точностью до 1 мм по лазерному замеру помещения.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#configurator" class="btn-primary">Собрать свой шкаф</a>
+
+              <div class="hero-stats">
+                <div class="stat-item">
+                  <span class="stat-val tabular-nums">14 дней</span>
+                  <span class="stat-lbl">Срок изготовления</span>
+                </div>
+                <div class="stat-item">
+                  <span class="stat-val tabular-nums">5 лет</span>
+                  <span class="stat-lbl">Гарантия на механику</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Реализованные проекты</h2>
+          <p class="section-sub">
+            Готовые архитектурные решения для спален, прихожих и гардеробных. Любой проект можно адаптировать под ваши габариты.
+          </p>
+        </div>
+
+        <div class="lookbook-grid">
+          <article class="lookbook-feature">
+            <div class="lookbook-media ratio-3-4">
+              <img src="assets/project-oak.jpg" alt="Встроенный шкаф-купе в шпоне европейского дуба до потолка" loading="lazy">
+            </div>
+            <div class="lookbook-meta">
+              <div class="lookbook-row-top">
+                <h3>ЖК «Садовые кварталы» · Шпон Дуб</h3>
+              </div>
+              <div class="lookbook-row-bot">
+                <div class="lookbook-nums">
+                  <span class="tabular-nums">3200 × 2780 × 620 мм</span>
+                  <span class="lookbook-price tabular-nums">284 000 ₽</span>
+                </div>
+                <button type="button" class="preset-link" data-preset="sadovye">Взять за основу в расчёт</button>
+              </div>
+            </div>
+          </article>
+
+          <div class="lookbook-side">
+            <article class="lookbook-card">
+              <div class="lookbook-media ratio-4-3">
+                <img src="assets/project-cashmere.jpg" alt="Шкаф-купе с матовыми фасадами эмаль кашемир и тонким чёрным профилем" loading="lazy">
+              </div>
+              <div class="lookbook-meta">
+                <div class="lookbook-row-top">
+                  <h3>Хамовники · Эмаль Кашемир</h3>
+                  <span class="lookbook-price tabular-nums">218 500 ₽</span>
+                </div>
+                <div class="lookbook-row-bot">
+                  <span class="lookbook-nums tabular-nums">2600 × 2650 × 600 мм</span>
+                  <button type="button" class="preset-link" data-preset="khamovniki">Взять за основу в расчёт</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="lookbook-card lookbook-offset">
+              <div class="lookbook-media ratio-4-3">
+                <img src="assets/wardrobe-glass.jpg" alt="Шкаф-купе с тонированным графитовым стеклом и внутренней подсветкой" loading="lazy">
+              </div>
+              <div class="lookbook-meta">
+                <div class="lookbook-row-top">
+                  <h3>Патриаршие · Стекло графит</h3>
+                  <span class="lookbook-price tabular-nums">265 000 ₽</span>
+                </div>
+                <div class="lookbook-row-bot">
+                  <span class="lookbook-nums tabular-nums">2900 × 2700 × 650 мм</span>
+                  <button type="button" class="preset-link" data-preset="patriarshie">Взять за основу в расчёт</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="configurator" class="section section-stone">
+      <div class="container">
+        <div class="config-head">
+          <h2>Архитектурный конструктор</h2>
+        </div>
+
+        <div class="config-shell">
+          <div class="step-tabs" role="tablist" aria-label="Шаги конструктора">
+            <button type="button" role="tab" class="step-tab is-active" data-step-tab="1" aria-selected="true">
+              <span class="step-num">01</span>
+              <span class="step-title">Размеры и тип</span>
+            </button>
+            <button type="button" role="tab" class="step-tab" data-step-tab="2" aria-selected="false">
+              <span class="step-num">02</span>
+              <span class="step-title">Фасады и профиль</span>
+            </button>
+            <button type="button" role="tab" class="step-tab" data-step-tab="3" aria-selected="false">
+              <span class="step-num">03</span>
+              <span class="step-title">Наполнение</span>
+            </button>
+            <button type="button" role="tab" class="step-tab" data-step-tab="4" aria-selected="false">
+              <span class="step-num">04</span>
+              <span class="step-title">Итог и заявка</span>
+            </button>
+          </div>
+
+          <div class="config-workspace">
+            <div class="elevation-pane">
+              <div class="elevation-topbar">
+                <span class="elevation-caption">Чертёж · Фронтальная проекция</span>
+                <div class="view-toggle" role="tablist" aria-label="Режим чертежа">
+                  <button type="button" role="tab" id="view-facade-btn" class="view-btn is-active" aria-selected="true">Фасад</button>
+                  <button type="button" role="tab" id="view-inside-btn" class="view-btn" aria-selected="false">Внутри</button>
+                </div>
+              </div>
+
+              <div class="elevation-canvas">
+                <svg id="wardrobe-elevation-svg" viewBox="0 0 520 340" class="elevation-svg" role="img" aria-label="Архитектурный чертёж шкафа">
+                  <line x1="80" y1="24" x2="440" y2="24" stroke="#6B6B68" stroke-width="1"></line>
+                  <line x1="80" y1="18" x2="80" y2="30" stroke="#6B6B68" stroke-width="1"></line>
+                  <line x1="440" y1="18" x2="440" y2="30" stroke="#6B6B68" stroke-width="1"></line>
+                  <text id="svg-width-label" x="260" y="16" text-anchor="middle" fill="#111111" font-family="JetBrains Mono, monospace" font-size="12">2800 мм</text>
+
+                  <line x1="44" y1="48" x2="44" y2="298" stroke="#6B6B68" stroke-width="1"></line>
+                  <line x1="38" y1="48" x2="50" y2="48" stroke="#6B6B68" stroke-width="1"></line>
+                  <line x1="38" y1="298" x2="50" y2="298" stroke="#6B6B68" stroke-width="1"></line>
+                  <text id="svg-height-label" x="34" y="173" text-anchor="middle" fill="#111111" font-family="JetBrains Mono, monospace" font-size="12" transform="rotate(-90 34 173)">2650 мм</text>
+
+                  <rect id="svg-outer-frame" x="80" y="48" width="360" height="250" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"></rect>
+                  <line id="svg-top-track" x1="80" y1="56" x2="440" y2="56" stroke="#111111" stroke-width="1"></line>
+                  <line id="svg-bot-track" x1="80" y1="292" x2="440" y2="292" stroke="#111111" stroke-width="1"></line>
+
+                  <g id="svg-doors-group"></g>
+
+                  <text id="svg-depth-label" x="260" y="324" text-anchor="middle" fill="#6B6B68" font-family="JetBrains Mono, monospace" font-size="12">Глубина 600 мм · Встроенный · 3 створки</text>
+                </svg>
+              </div>
+
+              <div class="elevation-footer tabular-nums">
+                <span>Допуск: ±1 мм</span>
+                <span id="svg-area-label">Площадь фасада: 7.42 м²</span>
+              </div>
+            </div>
+
+            <div class="steps-pane">
+              <div id="step-panel-1" class="step-panel">
+                <div class="field-group">
+                  <span class="field-label">Тип конструкции</span>
+                  <div class="type-grid" id="type-group"></div>
+                </div>
+
+                <div class="field-group">
+                  <label class="slider-block">
+                    <div class="field-head">
+                      <span class="field-label">Ширина</span>
+                      <span id="val-width" class="field-val tabular-nums">2800 мм</span>
+                    </div>
+                    <input id="input-width" class="arch-slider" type="range" min="1200" max="4200" step="50" value="2800">
+                    <div class="slider-bounds tabular-nums">
+                      <span>1200 мм</span>
+                      <span>4200 мм</span>
+                    </div>
+                  </label>
+
+                  <label class="slider-block">
+                    <div class="field-head">
+                      <span class="field-label">Высота</span>
+                      <span id="val-height" class="field-val tabular-nums">2650 мм</span>
+                    </div>
+                    <input id="input-height" class="arch-slider" type="range" min="2100" max="3000" step="10" value="2650">
+                    <div class="slider-bounds tabular-nums">
+                      <span>2100 мм</span>
+                      <span>3000 мм</span>
+                    </div>
+                  </label>
+
+                  <label class="slider-block">
+                    <div class="field-head">
+                      <span class="field-label">Глубина</span>
+                      <span id="val-depth" class="field-val tabular-nums">600 мм</span>
+                    </div>
+                    <input id="input-depth" class="arch-slider" type="range" min="450" max="750" step="10" value="600">
+                    <div class="slider-bounds tabular-nums">
+                      <span>450 мм</span>
+                      <span>750 мм</span>
+                    </div>
+                  </label>
+                </div>
+
+                <div class="field-group">
+                  <span class="field-label">Количество створок</span>
+                  <div class="doors-grid" id="doors-group"></div>
+                </div>
+              </div>
+
+              <div id="step-panel-2" class="step-panel" hidden>
+                <div class="field-group">
+                  <span class="field-label">Материал фасадов</span>
+                  <div class="list-options" id="materials-list"></div>
+                </div>
+
+                <div class="field-group">
+                  <span class="field-label">Профиль направляющих</span>
+                  <div class="doors-grid" id="profile-group"></div>
+                </div>
+              </div>
+
+              <div id="step-panel-3" class="step-panel" hidden>
+                <div class="field-group">
+                  <span class="field-label">Комплектация наполнения</span>
+                  <div class="list-options" id="interior-list"></div>
+                </div>
+
+                <label class="check-box-row">
+                  <span class="check-box-left">
+                    <input id="include-delivery" type="checkbox" checked>
+                    <span>Доставка и монтаж под ключ за 1 день</span>
+                  </span>
+                  <span class="option-right tabular-nums">+12 500 ₽</span>
+                </label>
+              </div>
+
+              <div id="step-panel-4" class="step-panel" hidden>
+                <div class="summary-box">
+                  <span class="field-label">Итоговая спецификация</span>
+                  <div class="summary-spec tabular-nums" id="summary-spec"></div>
+                  <div class="breakdown">
+                    <div class="breakdown-row">
+                      <span class="breakdown-label">Система, корпус и фурнитура</span>
+                      <span class="breakdown-val tabular-nums" id="br-base">58 000 ₽</span>
+                    </div>
+                    <div class="breakdown-row">
+                      <span class="breakdown-label">Фасады и профиль</span>
+                      <span class="breakdown-val tabular-nums" id="br-facade">144 000 ₽</span>
+                    </div>
+                    <div class="breakdown-row">
+                      <span class="breakdown-label">Внутреннее наполнение</span>
+                      <span class="breakdown-val tabular-nums" id="br-interior">0 ₽</span>
+                    </div>
+                    <div class="breakdown-row">
+                      <span class="breakdown-label">Доставка и монтаж</span>
+                      <span class="breakdown-val tabular-nums" id="br-delivery">12 500 ₽</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="lead-inputs">
+                  <input id="lead-name" class="text-input" type="text" placeholder="Ваше имя">
+                  <input id="lead-phone" class="text-input tabular-nums" type="tel" placeholder="+7 (___) ___-__-__">
+                </div>
+
+                <div class="tg-preview">
+                  <div class="tg-head">
+                    <span>Так заявка придёт в Telegram владельцу</span>
+                    <span>Предпросмотр</span>
+                  </div>
+                  <pre class="tg-body" id="tg-message"></pre>
+                </div>
+              </div>
+
+              <div class="step-bottom-bar">
+                <div>
+                  <span class="total-label">Ориентировочная стоимость</span>
+                  <span id="total-price" class="total-val tabular-nums">214 500 ₽</span>
+                </div>
+
+                <div class="step-nav-btns">
+                  <button type="button" id="prev-step-btn" class="btn-secondary" hidden>Назад</button>
+                  <button type="button" id="next-step-btn" class="btn-primary">Далее</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="materials" class="section">
+      <div class="container">
+        <div class="table-head-row">
+          <h2>Спецификация фасадных материалов</h2>
+          <span class="table-note">Сертифицированные плиты E1 · Фурнитура скрытого монтажа</span>
+        </div>
+
+        <div class="table-scroll">
+          <table class="spec-table">
+            <thead>
+              <tr>
+                <th scope="col">Материал фасада</th>
+                <th scope="col">Толщина</th>
+                <th scope="col">Цена за м²</th>
+                <th scope="col">Рекомендации по уходу</th>
+                <th scope="col"></th>
+              </tr>
+            </thead>
+            <tbody id="spec-table-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="showroom" class="showroom-section">
+      <div class="container showroom-grid">
+        <div class="showroom-box">
+          <h3>Шоурум «Линия шкафа»</h3>
+          <p>Москва, Центр дизайна Artplay, ул. Нижняя Сыромятническая, 10</p>
+          <p>Ежедневно 10:00 - 21:00 · Лазерный замер бесплатно при заказе · +7 495 128-40-10</p>
+        </div>
+
+        <div class="demo-box">
+          <span class="demo-tag">Демо-проект для портфолио</span>
+          <h3>Нужен такой же сайт с расчётом под ваш бизнес?</h3>
+          <p>
+            «Линия шкафа» - выдуманная компания. Этот сайт сделан как живой пример того, как можно заменить ручные расчёты и долгие переписки с клиентами: калькулятор наглядно показывает покупателю, из чего складывается цена, а заявка сразу приходит владельцу бизнеса в Telegram со всеми размерами, материалами и суммой.
+          </p>
+          <div class="demo-links">
+            <a href="https://t.me/volchw" target="_blank" rel="noopener noreferrer" class="btn-secondary">Написать разработчику (@volchw)</a>
+            <a href="https://github.com/Pharmacis1/liniya-shkafa" target="_blank" rel="noopener noreferrer" class="btn-secondary">Код на GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <span class="footer-brand">Линия шкафа</span>
+        <span class="footer-addr">Демонстрационный проект · 2026</span>
+      </div>
+      <div class="footer-right">
+        <span>Ежедневно 10:00 - 21:00</span>
+        <a href="tel:+74951284010">+7 495 128-40-10</a>
+        <a href="https://t.me/volchw" target="_blank" rel="noopener noreferrer">Разработка: @volchw</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
