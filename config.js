@@ -10,8 +10,8 @@ window.WARDROBE_CONFIG = {
     hours: 'Ежедневно 10:00 - 21:00',
     leadTime: '14 дней',
     warranty: '5 лет',
-    developerTelegram: '@volchw',
-    developerTelegramUrl: 'https://t.me/volchw',
+    developerTelegram: '@an_stelmakh',
+    developerTelegramUrl: 'https://t.me/an_stelmakh',
     developerGithubUrl: 'https://github.com/Pharmacis1/liniya-shkafa'
   },
 
