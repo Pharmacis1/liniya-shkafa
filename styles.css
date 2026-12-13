@@ -1141,11 +1141,30 @@ input[type="range"].arch-slider::-moz-range-thumb {
   }
 
   .hero-stage {
-    min-height: 540px;
+    min-height: 0;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-img {
+    position: relative;
+    inset: auto;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  .hero-overlay-wrap {
+    padding: 0;
   }
 
   .hero-card {
-    padding: 24px;
+    max-width: none;
+    border-left: 0;
+    border-right: 0;
+    padding: 24px 20px 28px;
   }
 
   .hero-stats {
